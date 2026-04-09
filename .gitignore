@@ -1,0 +1,5 @@
+app/node_modules/
+app/dist/
+past/node_modules/
+past/dist/
+.DS_Store
